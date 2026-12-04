@@ -5,6 +5,7 @@
 ## Company
 - [Home](https://reapercontrols.com/index.html): Company mission and overview.
 - [About](https://reapercontrols.com/about.html): Who Reaper Controls is, why the company exists, how products are designed and tested, and the folklore naming theme.
+- [Beta Testers](https://reapercontrols.com/beta.html): How the Reaper Controls beta program works, who it is looking for (running vehicles driven regularly, wiring comfort, honest feedback), what testers can expect, and an interest form. Applying does not guarantee a spot.
 - [Contact](https://reapercontrols.com/contact.html): Email nathan@reapercontrols.com; Missouri, USA. Product questions, build help, and shop, dealer or creator inquiries.
 - [Events](https://reapercontrols.com/events.html): Shows and events where Reaper Controls will appear. None confirmed yet.
 - [Products](https://reapercontrols.com/products.html): Store page. Nothing is for sale yet; sign up for launch updates.

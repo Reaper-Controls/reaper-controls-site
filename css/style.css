@@ -1411,3 +1411,34 @@ footer.site-footer{ padding: 64px 24px 0; background: #17191c; }
   .footer-bottom{ flex-direction: column; align-items: center; text-align: center; gap: 6px; }
   .footer-signup .waitlist-success{ text-align: center; }
 }
+
+/* ---------- beta opt-in checkbox (all sign-up forms) ---------- */
+.optin{ display: flex; align-items: flex-start; gap: 10px; margin-top: 14px; font-size: 13px; line-height: 1.5; color: var(--ink-dim); cursor: pointer; text-align: left; }
+.optin input[type=checkbox]{ flex: none; width: 17px; height: 17px; margin: 2px 0 0; padding: 0; accent-color: var(--rust); cursor: pointer; }
+.optin-required{ color: var(--ink); }
+.footer-form, .dev-signup-form{ flex-wrap: wrap; }
+.footer-form .optin, .dev-signup-form .optin{ order: 3; flex: 1 1 100%; margin-top: 8px; font-size: 12.5px; }
+@media (max-width: 720px){ .footer-form .optin{ max-width: 380px; } }
+
+/* ---------- In Development: beta link ---------- */
+.beta-link{ display: inline-block; margin-top: 14px; font-family: 'Oswald', sans-serif; font-size: 14px; letter-spacing: .03em; color: var(--ink); text-decoration: none; border-bottom: 1px solid var(--rust); padding-bottom: 2px; }
+.beta-link:hover{ color: #fff; border-bottom-color: var(--rust-hover); }
+
+/* ---------- Beta Testers page ---------- */
+.beta-steps{ padding-left: 22px; }
+.beta-steps li{ margin-bottom: 12px; padding-left: 4px; }
+.beta-steps li::marker{ color: var(--rust); font-family: 'Oswald', sans-serif; font-weight: 600; }
+.beta-apply{ margin-top: 64px; padding-top: 8px; }
+.beta-apply > h2{ font-size: clamp(24px, 3vw, 32px); }
+.beta-apply > p{ color: var(--ink-dim); margin-bottom: 20px; }
+.beta-form .field-row + .field-row, .beta-form .field-row + .field-full, .beta-form .field-full + .field-row, .beta-form .field-full + .field-full{ margin-top: 14px; }
+.beta-form .field-full{ display: flex; flex-direction: column; gap: 6px; }
+.beta-form textarea{ width: 100%; resize: vertical; font: inherit; }
+.check-group{ border: 0; padding: 0; margin: 14px 0 0; min-width: 0; }
+.check-group legend{ font-size: 12px; color: var(--ink-dim); padding: 0; margin-bottom: 8px; }
+.check-grid{ display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px 16px; }
+.check-grid label{ display: flex; align-items: center; gap: 9px; font-size: 15px; color: var(--ink); cursor: pointer; }
+.check-grid input{ width: 17px; height: 17px; margin: 0; padding: 0; accent-color: var(--rust); flex: none; }
+.radio-row{ grid-template-columns: repeat(2, max-content); gap: 10px 32px; }
+.beta-form .optin-required{ margin-top: 20px; font-size: 14px; }
+@media (max-width: 520px){ .check-grid{ grid-template-columns: repeat(2, minmax(0, 1fr)); } }
