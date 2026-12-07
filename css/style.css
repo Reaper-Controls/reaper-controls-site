@@ -803,6 +803,7 @@ main.pdp-main{
 
 .pdp-price{ font-family: 'Oswald', sans-serif; font-size: 22px; margin: -6px 0 22px; color: var(--ink); }
 .pdp-price .mono{ display: block; font-size: 11px; letter-spacing: .08em; color: var(--ink-dim); font-weight: 400; }
+.pdp-price-alt{ display: block; margin-top: 2px; font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: var(--ink-dim); }
 .pdp-side{ grid-column: 1 / -1; display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 24px; align-content: start; }
 .side-box{ border: 1px solid var(--line); background: var(--bg-raised); padding: 22px 22px 6px; }
 .side-box h3{ margin-bottom: 14px; }
