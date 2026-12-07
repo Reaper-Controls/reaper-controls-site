@@ -1444,3 +1444,7 @@ footer.site-footer{ padding: 64px 24px 0; background: #17191c; }
 .beta-form .optin-required{ margin-top: 20px; font-size: 14px; }
 @media (max-width: 520px){ .check-grid{ grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 .beta-steps li::before{ content: none; }
+/* "Includes Golem, a $179 value" line under kit prices */
+.pdp-price-value{ color: var(--ink); }
+.pdp-price-value a{ color: var(--ink); text-decoration: underline; text-decoration-color: var(--rust); text-underline-offset: 3px; }
+.pdp-price-value a:hover{ color: #fff; }
