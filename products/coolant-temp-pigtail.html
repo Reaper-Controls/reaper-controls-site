@@ -33,6 +33,7 @@
 .gallery-thumbs li{padding:0;margin:0}
 .gallery-thumbs li::before{content:none}
 .gallery-thumbs button[aria-current="true"]{border-color:var(--rust);box-shadow:0 0 0 1px var(--rust)}
+.gallery-thumbs--3{grid-template-columns:repeat(4,minmax(0,1fr))}
 .gallery-thumbs img{display:block;width:100%;height:100%;object-fit:cover}
 .pinout{width:100%;border-collapse:collapse;margin-top:6px}
 .pinout th,.pinout td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line)}
@@ -50,7 +51,7 @@
   "brand": { "@type": "Organization", "name": "Reaper Controls LLC" },
   "description": "A 12-inch, weather-sealed pigtail for GM 13516496 and Dorman 926-430 fuel pressure sensors and other 3-pin GT 150 sensors. Genuine Aptiv (Delphi) GT 150 housing and terminals, 22 AWG TXL wire, color-coded 5V, signal and ground. $19.99 with free shipping.",
   "category": "Automotive Wiring Harness",
-  "image": ["https://reapercontrols.com/images/photos/cts-pigtail-1.webp"],
+  "image": ["https://reapercontrols.com/images/photos/cts-pigtail-1.webp","https://reapercontrols.com/images/photos/cts-pigtail-2.webp","https://reapercontrols.com/images/photos/cts-pigtail-3.webp"],
   "offers": { "@type": "Offer", "availability": "https://schema.org/PreOrder", "price": "19.99", "priceCurrency": "USD" }
 }
 </script>
@@ -85,8 +86,13 @@
   <div class="pdp-top">
     <div class="pdp-gallery">
       <div class="pdp-media pdp-media--studio">
-        <img id="gallery-main" src="../images/photos/cts-pigtail-1.webp" alt="LS coolant temperature sensor pigtail: yellow 2-way sealed connector with blue seal, gray lock and 12-inch gray and yellow leads" width="1200" height="1200">
+        <img id="gallery-main" src="../images/photos/cts-pigtail-1.webp" alt="LS coolant temperature sensor pigtail: yellow 2-way sealed connector with blue seal and 12-inch gray and yellow leads" width="1200" height="1200">
       </div>
+      <ul class="gallery-thumbs gallery-thumbs--3" aria-label="Product photos">
+        <li><button type="button" aria-current="true" data-src="../images/photos/cts-pigtail-1.webp" data-alt="LS coolant temperature sensor pigtail: yellow 2-way sealed connector with blue seal and 12-inch gray and yellow leads"><img src="../images/photos/cts-pigtail-1-thumb.webp" alt="Angled view" width="240" height="240"></button></li>
+        <li><button type="button" data-src="../images/photos/cts-pigtail-2.webp" data-alt="Top view of the coolant temperature pigtail showing the Delphi-marked connector, gray terminal lock and full 12-inch leads"><img src="../images/photos/cts-pigtail-2-thumb.webp" alt="Full length" width="240" height="240" loading="lazy"></button></li>
+        <li><button type="button" data-src="../images/photos/cts-pigtail-3.webp" data-alt="Coolant temperature pigtail connector from above with gray and yellow leads looped"><img src="../images/photos/cts-pigtail-3-thumb.webp" alt="Connector from above" width="240" height="240" loading="lazy"></button></li>
+      </ul>
     </div>
 
     <div class="pdp-info">
@@ -183,7 +189,7 @@
           <li>Standalone EFI</li>
           <li>Gauges and fan controllers</li>
         </ul>
-        <p class="side-note">Check that your sensor has the 2-pin GM connector shown in the photo.</p>
+        <p class="side-note">Check that your sensor has the 2-pin GM connector shown in the photos.</p>
       </div>
     </aside>
   </div>
