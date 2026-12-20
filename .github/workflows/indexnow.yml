@@ -1,0 +1,43 @@
+name: IndexNow ping
+
+# After each publish to main, tell Bing (and other IndexNow search engines)
+# which pages changed, so they re-crawl them right away.
+on:
+  push:
+    branches: [main]
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Wait for GitHub Pages to deploy
+        run: sleep 90
+      - name: Submit changed pages
+        env:
+          BEFORE: ${{ github.event.before }}
+          AFTER: ${{ github.sha }}
+        run: |
+          KEY=38eaf4bf5e43f0108a76edf860a2523f
+          HOST=reapercontrols.com
+          if git cat-file -e "$BEFORE" 2>/dev/null; then
+            FILES=$(git diff --name-only --diff-filter=AM "$BEFORE" "$AFTER" -- '*.html')
+          else
+            FILES=$(git ls-files '*.html')
+          fi
+          URLS=""
+          for f in $FILES; do
+            # skip redirect stubs (noindex) and anything outside the public site
+            if grep -q 'http-equiv="refresh"' "$f"; then continue; fi
+            case "$f" in .github/*) continue;; esac
+            if [ "$f" = "index.html" ]; then u="https://$HOST/"; else u="https://$HOST/$f"; fi
+            URLS="$URLS\"$u\","
+          done
+          if [ -z "$URLS" ]; then echo "No page changes to submit."; exit 0; fi
+          URLS="[${URLS%,}]"
+          echo "Submitting: $URLS"
+          curl -sS -w "\nHTTP %{http_code}\n" -X POST "https://api.indexnow.org/indexnow" \
+            -H "Content-Type: application/json; charset=utf-8" \
+            -d "{\"host\":\"$HOST\",\"key\":\"$KEY\",\"keyLocation\":\"https://$HOST/$KEY.txt\",\"urlList\":$URLS}"
