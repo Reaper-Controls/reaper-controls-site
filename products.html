@@ -33,6 +33,17 @@
   "publisher": { "@type": "Organization", "name": "Reaper Controls LLC", "url": "https://reapercontrols.com/" }
 }
 </script>
+<style>
+.harness-shop{margin:56px auto 0;max-width:760px;text-align:center}
+.harness-shop h2{margin:0 0 8px}
+.harness-row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:22px}
+.harness-card{display:flex;flex-direction:column;align-items:center;gap:6px;padding:14px 14px 18px;border:1px solid var(--line);background:var(--raised);text-decoration:none;color:var(--ink);transition:border-color .15s,transform .15s}
+.harness-card:hover{border-color:var(--rust);transform:translateY(-3px)}
+.harness-card img{width:100%;max-width:220px;height:auto;background:#fff;margin-bottom:8px}
+.hc-name{font-family:'Oswald',sans-serif;font-size:18px}
+.hc-sub{font-family:'IBM Plex Mono',monospace;font-size:12px;color:var(--ink-dim)}
+@media(max-width:520px){.harness-row{gap:12px}.hc-name{font-size:15px}}
+</style>
 </head>
 <body class="pdp">
 
@@ -75,6 +86,15 @@
   <div class="hero-actions">
     <a class="btn btn-primary" href="in-development.html">See What's in Development</a>
   </div>
+
+  <section class="harness-shop" aria-labelledby="harness-h">
+    <h2 id="harness-h">Sensor pigtails, available soon</h2>
+    <p class="lede">Genuine Aptiv connectors, a full foot of 22 AWG TXL wire, and free shipping.</p>
+    <div class="harness-row">
+      <a class="harness-card" href="products/fuel-pressure-pigtail.html"><img src="images/photos/fp-pigtail-1-thumb.webp" alt="Fuel pressure sensor pigtail" width="240" height="240" loading="lazy"><span class="hc-name">Fuel Pressure Sensor Pigtail</span><span class="hc-sub">3-pin GT 150 · $19.99</span></a>
+      <a class="harness-card" href="products/coolant-temp-pigtail.html"><img src="images/photos/cts-pigtail-1-thumb.webp" alt="LS coolant temperature sensor pigtail" width="240" height="240" loading="lazy"><span class="hc-name">LS Coolant Temp Sensor Pigtail</span><span class="hc-sub">2-wire · $19.99</span></a>
+    </div>
+  </section>
 
   <section class="shop-updates" id="updates">
     <div class="waitlist">
