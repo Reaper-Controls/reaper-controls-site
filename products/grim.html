@@ -14,11 +14,11 @@
 <meta property="og:url" content="https://reapercontrols.com/products/grim.html">
 <meta property="og:title" content="Grim — All-in-One Closed-Loop Fuel Pump Controller — Reaper Controls">
 <meta property="og:description" content="Grim is an all-in-one closed-loop fuel pump controller for pumps up to 10A, like the Holley Blue and Red. It measures fuel pressure and corrects the pump's duty cycle in real time, with no separate power module needed, and sets up from your phone in the Veil app.">
-<meta property="og:image" content="https://reapercontrols.com/images/photos/grim-pro-og.webp">
+<meta property="og:image" content="https://reapercontrols.com/images/photos/grim-unit-og.webp">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Grim — All-in-One Closed-Loop Fuel Pump Controller — Reaper Controls">
 <meta name="twitter:description" content="Grim is an all-in-one closed-loop fuel pump controller for pumps up to 10A, like the Holley Blue and Red. It measures fuel pressure and corrects the pump's duty cycle in real time, with no separate power module needed, and sets up from your phone in the Veil app.">
-<meta name="twitter:image" content="https://reapercontrols.com/images/photos/grim-pro-og.webp">
+<meta name="twitter:image" content="https://reapercontrols.com/images/photos/grim-unit-og.webp">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Spectral:ital,wght@0,400;0,500;0,600;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -29,12 +29,27 @@
   "@type": "Product",
   "name": "Grim",
   "brand": { "@type": "Organization", "name": "Reaper Controls LLC" },
-  "image": "https://reapercontrols.com/images/renders/grim-enclosure-lg.webp",
+  "image": ["https://reapercontrols.com/images/photos/grim-unit-1.webp","https://reapercontrols.com/images/photos/grim-unit-2.webp","https://reapercontrols.com/images/photos/grim-unit-3.webp","https://reapercontrols.com/images/photos/grim-unit-4.webp"],
   "description": "Grim is an all-in-one closed-loop fuel pump controller for pumps up to 10A, like the Holley Blue and Red. It measures fuel pressure and corrects the pump's duty cycle in real time, with no separate power module needed, and sets up from your phone in the Veil app.",
   "category": "Automotive Fuel Pump Controller",
   "offers": { "@type": "Offer", "availability": "https://schema.org/PreOrder", "price": "249", "priceCurrency": "USD" }
 }
 </script>
+<style>
+.pdp-gallery{display:grid;gap:12px}
+.pdp-media--studio{background:#fff;padding:0;aspect-ratio:1/1;overflow:hidden}
+.pdp-media--studio img{width:100%;height:100%;object-fit:contain}
+.gallery-thumbs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:0;padding:0;list-style:none}
+.gallery-thumbs li{padding:0;margin:0}
+.gallery-thumbs li::before{content:none}
+.gallery-thumbs button{display:block;width:100%;padding:0;border:1px solid var(--line);background:#fff;cursor:pointer;aspect-ratio:1/1;overflow:hidden;transition:border-color .15s}
+.gallery-thumbs button:hover{border-color:var(--ink-dim)}
+.gallery-thumbs button[aria-current="true"]{border-color:var(--rust);box-shadow:0 0 0 1px var(--rust)}
+.gallery-thumbs img{display:block;width:100%;height:100%;object-fit:cover}
+.gallery-note{margin:0;font-size:13px;color:var(--ink-dim)}
+@media (max-width:880px){.pdp-media--studio{height:auto;aspect-ratio:1/1}}
+@media (max-width:520px){.pdp-media--studio{height:auto}}
+</style>
 </head>
 <body class="pdp">
 
@@ -64,9 +79,17 @@
   <p class="crumbs mono"><a href="../in-development.html">In Development</a><span>/</span>Fuel Pump Control<span>/</span>Grim</p>
 
   <div class="pdp-top">
-    <div class="pdp-media">
-      <img src="../images/renders/grim-enclosure-lg.webp?v=2" alt="Preliminary 3D render of the Grim enclosure: a compact box with the GRIM label on top and four spade terminals and a connector at the wire end" width="850" height="560">
-      <span class="pdp-media-tag mono">PRELIMINARY 3D RENDER · SIZING MODEL</span>
+    <div class="pdp-gallery">
+      <div class="pdp-media pdp-media--studio">
+        <img id="gallery-main" src="../images/photos/grim-unit-1.webp" alt="Grim prototype: black enclosure with the Reaper Controls logo and GRIM label, four spade terminals and a 3-wire sensor harness plugged in" width="1200" height="1200">
+      </div>
+      <ul class="gallery-thumbs" aria-label="Product photos">
+        <li><button type="button" aria-current="true" data-src="../images/photos/grim-unit-1.webp" data-alt="Grim prototype: black enclosure with the Reaper Controls logo and GRIM label, four spade terminals and a 3-wire sensor harness plugged in"><img src="../images/photos/grim-unit-1-thumb.webp" alt="Angled with harness" width="240" height="240"></button></li>
+        <li><button type="button" data-src="../images/photos/grim-unit-2.webp" data-alt="Grim terminal end: sensor connector and spade terminals labeled PUMP, GND, GND and 12V"><img src="../images/photos/grim-unit-2-thumb.webp" alt="Terminal labels" width="240" height="240" loading="lazy"></button></li>
+        <li><button type="button" data-src="../images/photos/grim-unit-3.webp" data-alt="Grim from above with its mounting tabs and the gray, blue and black sensor harness"><img src="../images/photos/grim-unit-3-thumb.webp" alt="Top with harness" width="240" height="240" loading="lazy"></button></li>
+        <li><button type="button" data-src="../images/photos/grim-unit-4.webp" data-alt="Grim at an angle showing the logo, mounting tabs and spade terminals"><img src="../images/photos/grim-unit-4-thumb.webp" alt="Angled view" width="240" height="240" loading="lazy"></button></li>
+      </ul>
+      <p class="gallery-note">Prototype unit shown. Production finish may differ.</p>
     </div>
 
     <div class="pdp-info">
@@ -248,5 +271,17 @@
 
 <script src="../js/waitlist.js?v=4" defer></script>
 <script src="../js/nav.js?v=2" defer></script>
+<script>
+{
+  const main=document.getElementById('gallery-main');
+  document.querySelectorAll('.gallery-thumbs button').forEach(b=>{
+    b.addEventListener('click',()=>{
+      main.src=b.dataset.src; main.alt=b.dataset.alt;
+      document.querySelectorAll('.gallery-thumbs button').forEach(x=>x.removeAttribute('aria-current'));
+      b.setAttribute('aria-current','true');
+    });
+  });
+}
+</script>
 </body>
 </html>
